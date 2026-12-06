@@ -1,0 +1,99 @@
+{
+  "version": "1.0",
+  "generator": "repocoy",
+  "originRepoName": "FURBISH-GPT",
+  "sourceRepoId": "1338506116",
+  "sourceRepoFullName": "Odum20/FURBISH-GPT",
+  "boundaryCounts": {
+    "sourceFilesProtected": 145,
+    "includedFilesCount": 8,
+    "failedFilesCount": 0
+  },
+  "excludedSourceFilesCount": 145,
+  "publicRepoName": "FURBISH-GPT-repocoy",
+  "publicRepoFullName": "Odum20/FURBISH-GPT-repocoy",
+  "publishedAt": "2026-12-06",
+  "headline": "FURBISH GPT",
+  "description": "AI-powered renovation platform turning space photos into photorealistic redesigns, material specs, and budget estimates, seamlessly connecting homeowners with verified contractors.",
+  "summary": "AI-powered renovation platform turning space photos into photorealistic redesigns, material specs, and budget estimates, seamlessly connecting homeowners with verified contractors.",
+  "license": "All-Rights-Reserved",
+  "primaryLanguage": "TypeScript",
+  "includedFiles": [
+    "README.md",
+    "LICENSE",
+    "temp.txt",
+    "redesign-playful-contemporary-1785164855206.jpg",
+    "Screenshot 2026-08-01 190810.png",
+    "Screenshot 2026-08-01 192536.png",
+    "Screenshot 2026-08-01 192556.png",
+    ".repocoy/manifest.json"
+  ],
+  "coverImageUrl": "https://res.cloudinary.com/dukipuswv/image/upload/v1785168112/90a393e6-e6a1-4425-86a8-cd8129e0170e_zznxjp.png",
+  "previewImageSource": "app-logo",
+  "liveDemoUrl": "https://furbish-gpt.vercel.app",
+  "selectedAssetIds": [
+    "custom_1796515310625_xov0h",
+    "custom_1796515271782_fsg2x",
+    "custom_1796515271804_j6r94",
+    "custom_1796515271841_0362d",
+    "asset_1338506116_0_README_md",
+    "asset_1338506116_2_temp_txt"
+  ],
+  "assetOverrides": {},
+  "assetReplacements": {},
+  "customFolders": [
+    "screenshots"
+  ],
+  "customAssets": [
+    {
+      "id": "custom_1796515310625_xov0h",
+      "name": "redesign-playful-contemporary-1785164855206.jpg",
+      "folder": "",
+      "content": "",
+      "mimeType": "image/jpeg",
+      "isBase64": true,
+      "sizeBytes": 692773,
+      "category": "image",
+      "previewType": "image",
+      "uploadedAt": "2026-12-06T00:01:50.625Z"
+    },
+    {
+      "id": "custom_1796515271782_fsg2x",
+      "name": "Screenshot 2026-08-01 190810.png",
+      "folder": "",
+      "content": "",
+      "mimeType": "image/png",
+      "isBase64": true,
+      "sizeBytes": 765186,
+      "category": "screenshot",
+      "previewType": "image",
+      "uploadedAt": "2026-12-06T00:01:11.782Z"
+    },
+    {
+      "id": "custom_1796515271804_j6r94",
+      "name": "Screenshot 2026-08-01 192536.png",
+      "folder": "",
+      "content": "",
+      "mimeType": "image/png",
+      "isBase64": true,
+      "sizeBytes": 741726,
+      "category": "screenshot",
+      "previewType": "image",
+      "uploadedAt": "2026-12-06T00:01:11.804Z"
+    },
+    {
+      "id": "custom_1796515271841_0362d",
+      "name": "Screenshot 2026-08-01 192556.png",
+      "folder": "",
+      "content": "",
+      "mimeType": "image/png",
+      "isBase64": true,
+      "sizeBytes": 511817,
+      "category": "screenshot",
+      "previewType": "image",
+      "uploadedAt": "2026-12-06T00:01:11.841Z"
+    }
+  ],
+  "quarantineOverrideUnlocked": false,
+  "overriddenAssetIds": []
+}
