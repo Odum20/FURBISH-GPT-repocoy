@@ -12,7 +12,7 @@
   "excludedSourceFilesCount": 145,
   "publicRepoName": "FURBISH-GPT-repocoy",
   "publicRepoFullName": "Odum20/FURBISH-GPT-repocoy",
-  "publishedAt": "2026-12-06",
+  "publishedAt": "2026-12-07",
   "headline": "FURBISH GPT",
   "description": "AI-powered renovation platform turning space photos into photorealistic redesigns, material specs, and budget estimates, seamlessly connecting homeowners with verified contractors.",
   "summary": "AI-powered renovation platform turning space photos into photorealistic redesigns, material specs, and budget estimates, seamlessly connecting homeowners with verified contractors.",
@@ -50,6 +50,7 @@
       "name": "redesign-playful-contemporary-1785164855206.jpg",
       "folder": "",
       "content": "",
+      "remoteUrl": "https://raw.githubusercontent.com/Odum20/FURBISH-GPT-repocoy/HEAD/redesign-playful-contemporary-1785164855206.jpg",
       "mimeType": "image/jpeg",
       "isBase64": true,
       "sizeBytes": 692773,
@@ -62,6 +63,7 @@
       "name": "Screenshot 2026-08-01 190810.png",
       "folder": "",
       "content": "",
+      "remoteUrl": "https://raw.githubusercontent.com/Odum20/FURBISH-GPT-repocoy/HEAD/Screenshot%202026-08-01%20190810.png",
       "mimeType": "image/png",
       "isBase64": true,
       "sizeBytes": 765186,
@@ -74,6 +76,7 @@
       "name": "Screenshot 2026-08-01 192536.png",
       "folder": "",
       "content": "",
+      "remoteUrl": "https://raw.githubusercontent.com/Odum20/FURBISH-GPT-repocoy/HEAD/Screenshot%202026-08-01%20192536.png",
       "mimeType": "image/png",
       "isBase64": true,
       "sizeBytes": 741726,
@@ -86,6 +89,7 @@
       "name": "Screenshot 2026-08-01 192556.png",
       "folder": "",
       "content": "",
+      "remoteUrl": "https://raw.githubusercontent.com/Odum20/FURBISH-GPT-repocoy/HEAD/Screenshot%202026-08-01%20192556.png",
       "mimeType": "image/png",
       "isBase64": true,
       "sizeBytes": 511817,
@@ -95,5 +99,43 @@
     }
   ],
   "quarantineOverrideUnlocked": false,
-  "overriddenAssetIds": []
+  "overriddenAssetIds": [],
+  "proofOfWorkDisplay": {
+    "showBrand": false,
+    "showCommitStats": false,
+    "showStack": true
+  },
+  "proofOfWork": {
+    "enabled": true,
+    "algorithm": "HMAC-SHA256",
+    "fingerprint": "ef19db5259e4",
+    "signature": "ef19db5259e46774e802eefbd8843cb1c5e8f48b2e11c7c27619a2504cf37a63",
+    "verifyPath": "/verify/Odum20/FURBISH-GPT-repocoy",
+    "display": {
+      "showBrand": false,
+      "showCommitStats": false,
+      "showStack": true
+    },
+    "stats": {
+      "version": "1.0",
+      "sourceRepoFullName": "Odum20/FURBISH-GPT",
+      "publicRepoFullName": "Odum20/FURBISH-GPT-repocoy",
+      "primaryLanguage": "TypeScript",
+      "languages": [
+        "TypeScript",
+        "JavaScript",
+        "Shell",
+        "React",
+        "Express",
+        "Gemini API",
+        "Tailwind CSS",
+        "Firebase"
+      ],
+      "commitCount": 8,
+      "lockedSourceFilesCount": 145,
+      "includedFilesCount": 7,
+      "includedFilesSha256": "7617aabe23ad8b114e023d7ae84e9475899fcaa092c7c2600e6c5ca8820ec98e",
+      "issuedAt": "2026-12-07T22:53:03.856Z"
+    }
+  }
 }

@@ -1,5 +1,7 @@
 # FURBISH GPT
 
+![Repository Telemetry](./.repocoy/verified-badge.svg)
+
 ## Project Overview
 
 AI-powered renovation platform turning space photos into photorealistic redesigns, material specs, and budget estimates, seamlessly connecting homeowners with verified contractors.
