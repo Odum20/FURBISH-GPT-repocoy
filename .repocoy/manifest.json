@@ -5,9 +5,8 @@
   "sourceRepoId": "1338506116",
   "sourceRepoFullName": "Odum20/FURBISH-GPT",
   "boundaryCounts": {
-    "sourceFilesProtected": 145,
     "includedFilesCount": 8,
-    "failedFilesCount": 0
+    "sourceFilesProtected": 145
   },
   "excludedSourceFilesCount": 145,
   "publicRepoName": "FURBISH-GPT-repocoy",
@@ -19,13 +18,13 @@
   "license": "All-Rights-Reserved",
   "primaryLanguage": "TypeScript",
   "includedFiles": [
-    "README.md",
     "LICENSE",
-    "temp.txt",
-    "redesign-playful-contemporary-1785164855206.jpg",
+    "README.md",
     "Screenshot 2026-08-01 190810.png",
     "Screenshot 2026-08-01 192536.png",
     "Screenshot 2026-08-01 192556.png",
+    "redesign-playful-contemporary-1785164855206.jpg",
+    "temp.txt",
     ".repocoy/manifest.json"
   ],
   "coverImageUrl": "https://res.cloudinary.com/dukipuswv/image/upload/v1785168112/90a393e6-e6a1-4425-86a8-cd8129e0170e_zznxjp.png",
@@ -101,18 +100,18 @@
   "quarantineOverrideUnlocked": false,
   "overriddenAssetIds": [],
   "proofOfWorkDisplay": {
-    "showBrand": false,
+    "showBrand": true,
     "showCommitStats": false,
     "showStack": true
   },
   "proofOfWork": {
     "enabled": true,
     "algorithm": "HMAC-SHA256",
-    "fingerprint": "ef19db5259e4",
-    "signature": "ef19db5259e46774e802eefbd8843cb1c5e8f48b2e11c7c27619a2504cf37a63",
+    "fingerprint": "4a357f430905",
+    "signature": "4a357f4309055a03bd928e2370acede0e10fe1c29d7996d4215229fc9345c61b",
     "verifyPath": "/verify/Odum20/FURBISH-GPT-repocoy",
     "display": {
-      "showBrand": false,
+      "showBrand": true,
       "showCommitStats": false,
       "showStack": true
     },
@@ -120,22 +119,24 @@
       "version": "1.0",
       "sourceRepoFullName": "Odum20/FURBISH-GPT",
       "publicRepoFullName": "Odum20/FURBISH-GPT-repocoy",
-      "primaryLanguage": "TypeScript",
+      "primaryLanguage": "React",
       "languages": [
-        "TypeScript",
-        "JavaScript",
-        "Shell",
         "React",
-        "Express",
         "Gemini API",
+        "TypeScript",
+        "Express",
         "Tailwind CSS",
-        "Firebase"
+        "Python",
+        "Firebase",
+        "Bun"
       ],
       "commitCount": 8,
       "lockedSourceFilesCount": 145,
       "includedFilesCount": 7,
       "includedFilesSha256": "7617aabe23ad8b114e023d7ae84e9475899fcaa092c7c2600e6c5ca8820ec98e",
-      "issuedAt": "2026-12-07T22:53:03.856Z"
+      "issuedAt": "2026-12-10T07:02:41.812Z"
     }
-  }
+  },
+  "schemaVersion": "1.0",
+  "lastSyncedAt": "Just now"
 }
